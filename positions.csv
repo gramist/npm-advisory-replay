@@ -1,0 +1,9 @@
+panel,end,unit,below,above,gap,point_list_absent,mixed,unknown,dated_below,after_september_2025,after_window_start
+sep2025,2026-06-29,coordinate,260,0,14,1,0,0,254,231,144
+sep2025,2026-06-29,advisory,47,0,0,1,1,0,,,
+sep2025,2026-09-30,coordinate,388,12,61,0,0,0,381,364,36
+sep2025,2026-09-30,advisory,47,2,3,0,6,0,,,
+validation,2026-06-29,coordinate,189,2,6,0,0,0,,,
+validation,2026-06-29,advisory,48,1,1,0,0,0,,,
+validation,2026-09-30,coordinate,260,7,40,0,0,0,,,
+validation,2026-09-30,advisory,54,2,3,0,5,0,,,
